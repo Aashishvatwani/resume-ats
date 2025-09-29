@@ -1,0 +1,56 @@
+# Job Description for High ATS Match
+
+**Position: Full Stack Developer - AI Integration**
+
+**Company: TechVision Solutions**
+
+**Job Description:**
+
+We are seeking a talented Full Stack Developer with AI integration experience to join our dynamic development team. The ideal candidate will have hands-on experience building scalable web applications using modern technologies.
+
+**Key Responsibilities:**
+- Develop and maintain full-stack applications using React.js, Next.js, and Node.js
+- Build responsive frontend interfaces using HTML, CSS, and JavaScript
+- Design and implement backend systems using Express.js and Firebase
+- Integrate AI solutions using APIs like Gemini API and Langchain
+- Work with databases including MySQL, MongoDB, and Firebase Realtime DB
+- Implement authentication systems using JWT tokens
+- Deploy applications on cloud platforms like Netlify, Vercel, and Railway
+- Collaborate on blockchain projects using Solidity and Web3 technologies
+- Develop mobile applications using React Native
+- Work with version control systems like Git and GitHub
+- Build intelligent systems with real-time location tracking and QR code functionality
+- Implement chatbot solutions and AI-powered features
+- Manage project workflows and participate in hackathons
+
+**Required Skills:**
+- Strong experience with React.js, Next.js, and JavaScript
+- Proficiency in Node.js and Express.js backend development
+- Experience with Firebase and Appwrite for backend services
+- Knowledge of MySQL and MongoDB databases
+- Familiarity with AI integration tools and APIs
+- Experience with deployment platforms like Netlify and Vercel
+- Understanding of blockchain technologies and smart contracts
+- Mobile development experience with React Native
+- Strong problem-solving skills and algorithmic thinking
+- Experience with real-time applications and WebSocket connections
+- Knowledge of authentication and security best practices
+
+**Preferred Qualifications:**
+- Bachelor's degree in Computer Science, AI/ML, or related field
+- 1+ years of experience in full-stack development
+- Experience with event management and project coordination
+- Active participation in coding competitions and hackathons
+- Experience with DevOps tools and cloud deployment
+- Knowledge of data structures and algorithms
+- Experience building attendance systems or management platforms
+- Background in organizing technical events
+
+**What We Offer:**
+- Opportunity to work on cutting-edge AI-integrated applications
+- Collaborative team environment with growth opportunities
+- Flexible working arrangements
+- Professional development and learning opportunities
+- Competitive compensation package
+
+Join our team to build innovative solutions that combine frontend excellence with AI-powered backend systems!
